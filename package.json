@@ -3,17 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "next dev",
     "build": "prisma generate && prisma db push && next build",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
-    "@neondatabase/serverless": "^1.2.1",
-    "@prisma/adapter-neon": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "next": "16.4.6",
-    "prisma": "^8.0.0-rc.35",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
@@ -24,6 +21,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "prisma": "^7.10.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }
