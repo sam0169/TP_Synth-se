@@ -15,7 +15,7 @@ export default function Navbar() {
 
   return (
     <nav className="bg-indigo-950 border-b-2 border-fuchsia-500 text-white px-6 py-4">
-      <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div className="w-full flex flex-col sm:flex-row items-center justify-between gap-3">
         <Link href="/" className="text-xl font-bold text-cyan-300">
           CampusPrêt
         </Link>
