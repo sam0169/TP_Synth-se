@@ -31,4 +31,4 @@ Projet de synthèse — Programmation avancée (420-VA9-LP). Développeur : Sali
 3. Ajouter la variable d'environnement `DATABASE_URL` (URL Neon). Ne jamais mettre cette URL dans le code.
 4. Le build exécute `prisma generate && prisma db push && next build`.
 
-URL déployée :
+URL déployée : https://tp-synth-se.vercel.app.
