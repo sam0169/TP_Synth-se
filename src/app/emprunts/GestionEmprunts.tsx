@@ -57,10 +57,6 @@ export default function GestionEmprunts({ equipements, emprunts }: Props) {
 
   return (
     <>
-      {message && (
-        <MessageAlert type={message.type} message={message.texte} />
-      )}
-
       {/* Formulaire de prêt */}
       <form
         key={formKey}
@@ -113,12 +109,19 @@ export default function GestionEmprunts({ equipements, emprunts }: Props) {
             />
           </div>
         </div>
-        <button
-          type="submit"
-          className="mt-3 bg-amber-500 text-slate-900 font-semibold px-4 py-2 rounded hover:bg-amber-400"
-        >
-          Enregistrer le prêt
-        </button>
+        <div className="mt-3 flex flex-wrap items-center gap-3">
+          <button
+            type="submit"
+            className="bg-amber-500 text-slate-900 font-semibold px-4 py-2 rounded hover:bg-amber-400"
+          >
+            Enregistrer le prêt
+          </button>
+          {message && (
+            <div className="flex-1 min-w-48 [&>div]:mb-0">
+              <MessageAlert type={message.type} message={message.texte} />
+            </div>
+          )}
+        </div>
       </form>
 
       {/* Historique des emprunts */}
@@ -154,6 +157,7 @@ export default function GestionEmprunts({ equipements, emprunts }: Props) {
                     <StatusBadge
                       actif={!em.dateRetour}
                       texte={em.dateRetour ? "Retourné" : "Actif"}
+                      neutre={!!em.dateRetour}
                     />
                   </td>
                   <td className="p-3">
