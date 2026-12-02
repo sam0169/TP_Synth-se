@@ -14,7 +14,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="fr">
-      <body className="bg-gray-50 min-h-screen">
+      <body className="bg-slate-950 text-slate-100 min-h-screen">
         <Navbar />
         <main className="max-w-5xl mx-auto px-4 py-8">{children}</main>
       </body>

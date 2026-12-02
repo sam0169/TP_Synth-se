@@ -37,7 +37,7 @@ export default async function PageEmprunts() {
 
   return (
     <div>
-      <h1 className="text-2xl font-bold mb-6">Gestion des emprunts</h1>
+      <h1 className="text-2xl font-bold mb-6 text-amber-300">Gestion des emprunts</h1>
       <GestionEmprunts
         equipements={equipements}
         emprunts={empruntsSerialises}

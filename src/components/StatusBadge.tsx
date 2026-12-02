@@ -8,8 +8,8 @@ export default function StatusBadge({ actif, texte }: Props) {
     <span
       className={`px-2 py-1 rounded-full text-xs font-medium ${
         actif
-          ? "bg-green-100 text-green-700"
-          : "bg-red-100 text-red-700"
+          ? "bg-emerald-500/20 text-emerald-300"
+          : "bg-rose-500/20 text-rose-300"
       }`}
     >
       {texte}

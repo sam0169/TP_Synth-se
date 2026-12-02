@@ -16,18 +16,18 @@ export default function EquipementCard({
   disponible,
 }: Props) {
   return (
-    <div className="border rounded-lg p-4 bg-white shadow-sm">
+    <div className="border border-slate-700 border-t-4 border-t-cyan-400 rounded-lg p-4 bg-slate-900">
       <div className="flex justify-between items-start">
         <div>
-          <h3 className="font-semibold text-lg">{nom}</h3>
-          <p className="text-gray-500 text-sm">{categorie}</p>
+          <h3 className="font-semibold text-lg text-white">{nom}</h3>
+          <p className="text-cyan-300 text-sm">{categorie}</p>
         </div>
         <StatusBadge actif={disponible > 0} texte={`${disponible} dispo`} />
       </div>
       {description && (
-        <p className="text-gray-600 text-sm mt-2">{description}</p>
+        <p className="text-slate-300 text-sm mt-2">{description}</p>
       )}
-      <p className="text-sm text-gray-400 mt-2">
+      <p className="text-sm text-slate-500 mt-2">
         Total : {quantiteTotale} · Disponibles : {disponible}
       </p>
     </div>

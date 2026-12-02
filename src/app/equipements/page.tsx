@@ -10,7 +10,7 @@ export default async function PageEquipements() {
 
   return (
     <div>
-      <h1 className="text-2xl font-bold mb-6">Gestion des équipements</h1>
+      <h1 className="text-2xl font-bold mb-6 text-fuchsia-300">Gestion des équipements</h1>
       <GestionEquipements equipements={equipements} />
     </div>
   );

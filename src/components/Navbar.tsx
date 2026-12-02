@@ -14,9 +14,9 @@ export default function Navbar() {
   ];
 
   return (
-    <nav className="bg-blue-600 text-white px-6 py-4">
+    <nav className="bg-indigo-950 border-b-2 border-fuchsia-500 text-white px-6 py-4">
       <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
-        <Link href="/" className="text-xl font-bold">
+        <Link href="/" className="text-xl font-bold text-cyan-300">
           CampusPrêt
         </Link>
         <div className="flex gap-2">
@@ -26,8 +26,8 @@ export default function Navbar() {
               href={lien.href}
               className={`px-3 py-1 rounded text-sm ${
                 pathname === lien.href
-                  ? "bg-white text-blue-600 font-semibold"
-                  : "hover:bg-blue-500"
+                  ? "bg-fuchsia-500 text-white font-semibold"
+                  : "text-indigo-100 hover:bg-indigo-800"
               }`}
             >
               {lien.label}

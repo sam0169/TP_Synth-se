@@ -65,17 +65,17 @@ export default function GestionEmprunts({ equipements, emprunts }: Props) {
       <form
         key={formKey}
         action={gererSoumission}
-        className="bg-white p-4 rounded-lg shadow-sm border mb-6"
+        className="bg-slate-900 p-4 rounded-lg border border-amber-500/50 mb-6"
       >
-        <h2 className="font-semibold mb-3">Nouveau prêt</h2>
+        <h2 className="font-semibold mb-3 text-amber-300">Nouveau prêt</h2>
         <div className="grid gap-3 sm:grid-cols-3">
           <div>
-            <label className="block text-sm text-gray-600 mb-1">
+            <label className="block text-sm text-slate-300 mb-1">
               Équipement *
             </label>
             <select
               name="equipementId"
-              className="w-full border rounded px-3 py-2"
+              className="w-full border border-slate-600 bg-slate-800 text-slate-100 rounded px-3 py-2 outline-none focus:border-amber-400"
               required
             >
               <option value="">-- Choisir --</option>
@@ -91,44 +91,44 @@ export default function GestionEmprunts({ equipements, emprunts }: Props) {
             </select>
           </div>
           <div>
-            <label className="block text-sm text-gray-600 mb-1">
+            <label className="block text-sm text-slate-300 mb-1">
               Nom étudiant *
             </label>
             <input
               type="text"
               name="nomEtudiant"
-              className="w-full border rounded px-3 py-2"
+              className="w-full border border-slate-600 bg-slate-800 text-slate-100 rounded px-3 py-2 outline-none focus:border-amber-400"
               required
             />
           </div>
           <div>
-            <label className="block text-sm text-gray-600 mb-1">
+            <label className="block text-sm text-slate-300 mb-1">
               Courriel *
             </label>
             <input
               type="email"
               name="courrielEtudiant"
-              className="w-full border rounded px-3 py-2"
+              className="w-full border border-slate-600 bg-slate-800 text-slate-100 rounded px-3 py-2 outline-none focus:border-amber-400"
               required
             />
           </div>
         </div>
         <button
           type="submit"
-          className="mt-3 bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+          className="mt-3 bg-amber-500 text-slate-900 font-semibold px-4 py-2 rounded hover:bg-amber-400"
         >
           Enregistrer le prêt
         </button>
       </form>
 
       {/* Historique des emprunts */}
-      <h2 className="font-semibold mb-3">Historique des emprunts</h2>
+      <h2 className="font-semibold mb-3 text-amber-300">Historique des emprunts</h2>
       {emprunts.length === 0 ? (
-        <p className="text-gray-500">Aucun emprunt enregistré.</p>
+        <p className="text-slate-400">Aucun emprunt enregistré.</p>
       ) : (
         <div className="overflow-x-auto">
-          <table className="w-full bg-white rounded-lg shadow-sm border text-sm">
-            <thead className="bg-gray-50">
+          <table className="w-full bg-slate-900 rounded-lg border border-slate-700 text-sm text-slate-200">
+            <thead className="bg-slate-800 text-amber-200">
               <tr>
                 <th className="text-left p-3">Étudiant</th>
                 <th className="text-left p-3">Équipement</th>
@@ -139,10 +139,10 @@ export default function GestionEmprunts({ equipements, emprunts }: Props) {
             </thead>
             <tbody>
               {emprunts.map((em) => (
-                <tr key={em.id} className="border-t">
+                <tr key={em.id} className="border-t border-slate-700">
                   <td className="p-3">
                     <div>{em.nomEtudiant}</div>
-                    <div className="text-gray-400 text-xs">
+                    <div className="text-slate-500 text-xs">
                       {em.courrielEtudiant}
                     </div>
                   </td>
@@ -160,7 +160,7 @@ export default function GestionEmprunts({ equipements, emprunts }: Props) {
                     {!em.dateRetour && (
                       <button
                         onClick={() => gererRetour(em.id)}
-                        className="text-sm border px-3 py-1 rounded hover:bg-gray-50"
+                        className="text-sm border border-amber-400/60 text-amber-300 px-3 py-1 rounded hover:bg-amber-500/10"
                       >
                         Retourner
                       </button>

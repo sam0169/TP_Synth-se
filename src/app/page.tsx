@@ -13,10 +13,10 @@ export default async function PageCatalogue() {
 
   return (
     <div>
-      <h1 className="text-2xl font-bold mb-6">Catalogue d'équipements</h1>
+      <h1 className="text-2xl font-bold mb-6 text-cyan-300">Catalogue d'équipements</h1>
 
       {equipements.length === 0 ? (
-        <p className="text-gray-500">Aucun équipement enregistré.</p>
+        <p className="text-slate-400">Aucun équipement enregistré.</p>
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {equipements.map((eq) => (

@@ -8,8 +8,8 @@ export default function MessageAlert({ type, message }: Props) {
     <div
       className={`p-3 rounded-lg text-sm mb-4 ${
         type === "succes"
-          ? "bg-green-50 text-green-700 border border-green-200"
-          : "bg-red-50 text-red-700 border border-red-200"
+          ? "bg-emerald-500/10 text-emerald-300 border border-emerald-500/40"
+          : "bg-rose-500/10 text-rose-300 border border-rose-500/40"
       }`}
     >
       {type === "succes" ? "✓" : "✗"} {message}
